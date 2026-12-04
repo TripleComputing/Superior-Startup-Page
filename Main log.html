@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IdkSterling</title>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <video muted loop autoplay class="bgvideo">
+            <source src="C:\Users\funny\OneDrive\Pictures\Documents\Superior Startup Page\Timelapse.mp4" />
+        </video>
+        <script src="Untitled-1.js" defer></script>
+        <audio autoplay loop id="bgmusic">
+            <source src="Survivor!.io - Menu Theme.mp3" type="audio/mp3">
+        </audio>
+        <link rel="stylesheet" href="css.css">
+        <div class="rect box1" id="animated">
+            <p><h1 class="ThisCafe">HEY! Login to save your Data here.</h1></p>
+            <p>
+                Last name: <input id="lastname" placeholder="Enter your Last name.">
+                <br />First Name:<input id="firstname" placeholder="Enter your first name.">
+                <br />Misc names: <input id="miscname" placeholder="Enter any other name(s) you have.">
+            </p>
+            Date of birth<input type="date" id="date" />
+            <br />
+            <button title="Generate!" id="Generator" onclick="GenerateStudentDetails()">Sumbit & Generate a Matric Number</button>
+            <p id="message1"></p>
+            Oh, we also<ol>
+                <li>Generate School Emails</li>
+                <li>Generate Student exclusive Matric Numbers</li>
+                <li>organize student data</li>
+                <li>Support services required for students to access resources</li>
+            </ol>
+            <a href="#table" class="link">Take a look at our table!</a>
+            <i>Consider going to babcock university!</i><p>Consider watcing this timelaspe video while you wait.</p>
+            <video controls class="timelapse">
+                <source src="C:\Users\funny\OneDrive\Pictures\Documents\Superior Startup Page\Toothpaste.mp4" type="video/mp4" />
+            </video>
+        </div>
+        <div class="rect box2" id="animated">
+            <p><h2>Here is a list of student data we collected! Just enter You name and DOB! A cell will be automatically generated!</h2></p>
+            <table id="table">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Matric Number</th>
+                        <th>Generated Email</th>
+                        <th>D.O.B.</th>
+                    </tr>
+                </thead>
+                <tbody>
+                </tbody>
+            </table>
+            <output></output>
+        </div>
+    </div>
+</body>
+</html>

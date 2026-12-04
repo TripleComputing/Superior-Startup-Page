@@ -1,0 +1,173 @@
+@font-face {
+    font-family: 'ThisCafe';
+    src: url("ThisCafe.otf");
+}
+
+@font-face {
+    font-family: 'omniblack';
+    src: url("omniblack.outline.otf");
+}
+
+@keyframes float
+{
+  0% {transform: TranslateY(-4px);}
+  50% {transform: TranslateY(4px);}
+  100% {transform: translateY(-4px)}
+}
+
+@keyframes warning-string
+{
+    0% {color:rgb(0, 0, 0); font-size: var(--BaseFontSize) }
+    50% {color: rgb(255, 0, 0); font-size: calc(1.2 * var(--BaseFontSize))}
+    100% {color: rgb(0, 0, 0); font-size: var(--BaseFontSize)}
+}
+
+@keyframes gradient-flow
+{
+  0% {background-position: 0% 50%, center;}
+  50% {background-position: 100% 50%, center;}
+  100% {background-position: 0% 50%, center;}
+}
+
+:root
+{
+    --BaseFontSize: 48px;
+    --TablefontSize: 16px
+}
+
+input, select, option, button
+{
+    border: 2px solid #000000;
+    border-radius: 6px;
+    padding: 8px;
+    text-align: left;
+    background-color: #cdcdcd;
+    font: var(--TablefontSize) 'Arial';  
+}
+
+@keyframes darken-large
+{
+  from{padding: 9px; background-color: #9a9a9a;}
+  to{padding: 12px;  background-color: #6b6b6b;}
+}
+@keyframes darken
+{
+  from{padding: 8px; background-color: #cdcdcd;}
+  to{padding: 9px; background-color: #9a9a9a;}
+}
+@keyframes return-to-normal-inputbox
+{
+    from {padding: 9px; background-color: #9a9a9a:}
+    to{padding: 8px; background-color: #cdcdcd;}
+}
+
+input:focus
+{
+    animation: darken-large 0.25s ease 1 forwards;
+}
+input:not(:hover), button:not(:hover) {
+    animation: return-to-normal-inputbox 0.25s ease 1 forwards;
+}
+input:hover, button:hover
+{
+  animation: darken 0.25s ease 1 forwards;
+}
+
+
+body {
+    position:relative;
+    width: 100%;
+    height: 110%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+video.bgvideo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    min-height: 100%;
+    object-fit: cover;
+    z-index: -1
+}
+div.container 
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+
+    height:max-content;
+    width:fit-content;
+    padding: 12px;
+    background: rgba(63, 19, 106,0.5) fixed;
+    border:4px solid #000000;
+    border-radius: 6px;
+
+}
+
+:hover::after
+{
+    border: 2px solid #000000;
+    border-radius: 6px;
+    padding: 8px 10px;
+    text-align: left;
+    background-color: #cdcdcd;
+    font: calc(var(--TablefontSize)/2) 'Arial';
+}
+div.box2 {
+    background-image: linear-gradient(45deg, rgba(255, 0, 0, 0.5), rgba(0, 255, 0, 0.5), rgba(0, 0, 255, 0.5)), url('classroomimage.jpg');
+}
+div.box1 {
+    background-image: linear-gradient(45deg, rgba(255, 0, 0, 0.5), rgba(0, 255, 0, 0.5), rgba(0, 0, 255, 0.5)), url("Classroom.jpg");
+}
+video.timelapse
+{
+    border-radius: 8px;
+    border: 8px solid #000000
+}
+div#animated.box1, div.box2
+{
+  width:100%;
+  min-height: 200px; 
+  padding: 60px 20px; 
+
+ 
+  background-repeat: no-repeat;
+  background-size: 400% 400%, 100% 100%;
+  background-position: 0% 50%, center;
+  animation: gradient-flow linear 8s infinite, float ease-in-out 4s infinite;
+}
+
+    table {
+        font: var(--TablefontSize) 'omniblack', 'Arial';
+        border-collapse: collapse;
+        overflow: hidden;
+    }
+
+th, td {
+    width:100%;
+    border: 2px solid #000000;
+    border-radius: 6px;
+    padding: 8px;
+    text-align: left;
+}
+
+th, td {
+    background-color: #a5a5a5;
+}
+
+div.box2 {
+        width = 100%;
+        height = 100%;
+}
+
+    div.rect {
+        font: calc(var(--TablefontSize) * 1.05) 'omniblack', 'Arial';
+        text-align: center;
+        border-radius: 10px;
+        border: 4px solid #000000;
+    }
+
